@@ -20,8 +20,8 @@ driver = webdriver.Chrome(options=options)
 import psycopg2
 
 #connecting to our SQL database
-connection = psycopg2.connect(database="etagi_sell", user="postgres", password="kworb1791!",
-                              host="127.0.0.1", port="5432")
+connection = psycopg2.connect(database="****", user="*****", password="*****",
+                              host="*****", port="*****")
 
 cursor = connection.cursor()
 
