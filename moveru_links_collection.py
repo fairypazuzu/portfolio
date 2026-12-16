@@ -19,7 +19,7 @@ options.add_argument("--headless")
 driver = webdriver.Firefox(options=options)
 
 #connecting to the SQL database
-connection = psycopg2.connect(database="move_sell", user="postgres", password="kworb1791!",
+connection = psycopg2.connect(database="move_sell", user="postgres", password="*****",
                               host="127.0.0.1", port="5432")
 
 connection.autocommit = True
